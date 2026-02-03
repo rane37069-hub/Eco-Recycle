@@ -1,5 +1,12 @@
 # Waste Management & Recycling Information Website
 
+## 🌐 Live Demo
+[![Netlify Status](https://img.shields.io/badge/Netlify-Deployed-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://eco-recycleproject.netlify.app/)
+
+**Visit the live website:** [https://eco-recycleproject.netlify.app/](https://eco-recycleproject.netlify.app/)
+
+---
+
 A comprehensive educational website about waste management and recycling, created as a college project.
 
 ## 📋 Project Overview
